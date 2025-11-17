@@ -64,6 +64,8 @@ The adoption of AI-assisted coding has dramatically increased development veloci
 
 _(PR improvements to this manifesto, if you have any)_
 
+hi
+
 ## Signed
 
 1. [@rywalker](https://twitter.com/rywalker) [Tembo](https://tembo.io)
